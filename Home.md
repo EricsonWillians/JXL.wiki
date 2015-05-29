@@ -2,7 +2,7 @@
 
 * [What's expected from you](https://github.com/EricsonWillians/JXL/wiki#whats-expected-from-you)
 * [How?](https://github.com/EricsonWillians/JXL/wiki#how)
-* [JXL Examples](https://github.com/EricsonWillians/JXL/wiki#JXL-examples)
+* [JXL Examples](https://github.com/EricsonWillians/JXL/wiki#jxl-examples)
 * [Keyword XML Tags](https://github.com/EricsonWillians/JXL/wiki#keyword-xml-tags)
 
 #### What's expected from you
