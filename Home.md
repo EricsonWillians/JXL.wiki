@@ -1,5 +1,11 @@
 # JXL Documentation
 
+#### Keyword Tags
+* JXL
+* python
+
+#### Examples
+
 JXL Hello World example (I'll include the version and encoding only on this one):
 
 ```
@@ -16,10 +22,6 @@ JXL Hello World example (I'll include the version and encoding only on this one)
 Terminal command to run the XML file:
 
 `java -jar jython.jar JXLInterpreter.py file.xml`
-
-#### Keyword Tags
-* JXL
-* python
 
 Python statements from inside the XML file using the python keyword tag:
 
