@@ -1,8 +1,9 @@
 # JXL Documentation
 
-#### Keyword Tags
+#### Keyword XML Tags
 
 * JXL
+* print
 * python
 
 #### What's expected from you
