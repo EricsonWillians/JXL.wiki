@@ -14,7 +14,7 @@
 
 ###### Observation:
 
-JXL is heavily under development and at it's current state it's impossible to be used as a primary programming language (In case you know nothing about [Computer Programming](http://en.wikipedia.org/wiki/Computer_programming)). So, if you don't know Python or Java or any programming language, you should probably get out and start learning them.
+JXL is heavily under development and at it's current state it's impossible to be used as a primary programming language (In case you know nothing about [Computer Programming](http://en.wikipedia.org/wiki/Computer_programming)). So, if you don't know Python or Java or any programming language, you're probably in the wrong place.
 
 #### How?
 
