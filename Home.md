@@ -1,6 +1,6 @@
 # JXL Documentation
 
-JXL Hello World example:
+JXL Hello World example (I'll include the version and encoding only on this one):
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -20,3 +20,14 @@ Terminal command to run the XML file:
 #### Keyword Tags
 * JXL
 * python
+
+Python statements from inside the XML file using the python keyword tag:
+
+```
+<JXL>
+	<main>
+		<var>7</var>
+		<python>x = 2 ; print(x * var)</python>
+	</main>
+</JXL>
+```
