@@ -103,7 +103,7 @@ You can't split the code inside the python keyword tag in multiple lines because
 <JXL>
 	<main>
 		<l>[x for x in range(100)]</l> <!-- list object gets stored in l -->
-		<print>[x for x in range(100)]</print>
+		<print>l</print>
 	</main>
 </JXL>
 ```
