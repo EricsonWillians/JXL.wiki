@@ -3,7 +3,7 @@
 * [Keyword XML Tags](https://github.com/EricsonWillians/JXL/wiki#keyword-xml-tags)
 * [What's expected from you](https://github.com/EricsonWillians/JXL/wiki#whats-expected-from-you)
 * [How?](https://github.com/EricsonWillians/JXL/wiki#how)
-* [Trivial Examples](https://github.com/EricsonWillians/JXL/wiki#trivial-examples)
+* [JXL Examples](https://github.com/EricsonWillians/JXL/wiki#trivial-examples)
 
 #### Keyword XML Tags
 
@@ -36,7 +36,7 @@ Where the file.xml is the path to your file, of course. The path is passed as a 
 
 Soon I'll make it less painful to execute the xml files.
 
-#### Trivial Examples
+#### JXL Examples
 
 **JXL Hello World! example:**
 
