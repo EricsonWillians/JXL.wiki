@@ -73,7 +73,7 @@ Soon I'll make it less painful to execute the xml files.
 <JXL>
 	<main>
 		<var>7</var>
-		<python>x = 2 ; print(x * var)</python>
+		<python>x = 2; print(x * var)</python>
 	</main>
 </JXL>
 ```
@@ -83,7 +83,7 @@ Soon I'll make it less painful to execute the xml files.
 ```
 <JXL>
 	<main>
-		<python>x = 3;y = 5; print(x + y)</python>
+		<python>x = 3; y = 5; print(x + y)</python>
 		<python>x = 7; print(x * y)</python>
 	</main>
 </JXL>
