@@ -12,7 +12,7 @@
 * That you have some skills with the [Java Programming Language](http://www.oracle.com/technetwork/java/index-138747.html).
 * Also, knowing [Jython](http://www.jython.org/) would be awesome.
 
-###### Observations:
+###### Observation:
 
 JXL is heavily under development and at it's current state it's impossible to be used as a primary programming language (In case you know nothing about Computer Programming). So, if you don't know Python or Java or any programming language, you should probably get out and start learning them.
 
