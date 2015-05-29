@@ -18,11 +18,15 @@ JXL is under development and at it's current state it's impossible to be used as
 
 #### How?
 
-Terminal command to run the XML file:
+You need to download the [Standalone Jython 2.7.0](http://www.jython.org/downloads.html) jar file and have java installed in your computer. After you have it, and you've downloaded JXLInterpreter.py, you can execute the xml files with the following command:
 
 `java -jar jython.jar JXLInterpreter.py file.xml`
 
-Where the file.xml is the path to your file, of course. The path is passed as a command-line argument to the JXLInterpreter.
+Where the file.xml is the path to your file, of course. The path is passed as a command-line argument to the JXLInterpreter. The jython.jar is the file present in this github, but in case you download the one from the jython.org instead, the command would be:
+
+`java -jar jython-standalone-2.7.0.jar JXLInterpreter.py file.xml`
+
+Soon I'll make it less painful to execute the xml files.
 
 #### Trivial Examples
 
