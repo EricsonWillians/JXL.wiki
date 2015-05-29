@@ -9,7 +9,7 @@
 
 * That you know how to program in the [Python Programming Language](http://python.org/).
 * That you have at least some basic understanding of [XML](http://www.w3.org/XML/).
-* And it's desirable that you also know how to program in the [Java Programming Language](http://www.oracle.com/technetwork/java/index-138747.html)
+* That you have some skills with the [Java Programming Language](http://www.oracle.com/technetwork/java/index-138747.html).
 * Also, knowing [Jython](http://www.jython.org/) would be awesome.
 
 ###### Observations:
