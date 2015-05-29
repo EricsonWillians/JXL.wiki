@@ -97,6 +97,17 @@ I'll include the version and encoding only on this one.
 
 You can't split the code inside the python keyword tag in multiple lines because, if you want to do that, you should just close JXL and stick with pure Python.
 
+**Python list tag assignment example:**
+
+```
+<JXL>
+	<main>
+		<l>[x for x in range(100)]</l> <!-- list object gets stored in l -->
+		<print>[x for x in range(100)]</print>
+	</main>
+</JXL>
+```
+
 **Multiple scopes:**
 
 ```
