@@ -93,3 +93,26 @@ Soon I'll make it less painful to execute the xml files.
 ###### Observation:
 
 You can't split the code inside <python> in multiple lines because, if you want that, you should just close JXL and stick with pure Python.
+
+**Multiple scopes:**
+
+```
+<JXL>
+	<scope0>
+		<x>3</x>
+		<print>x</print>
+	</scope0>
+	<scope1>
+		<x>8</x>
+		<print>x</print>
+	</scope1>
+	<scope2>
+		<x>5</x>
+		<print>x</print>
+	</scope2>
+</JXL>
+```
+
+###### Observation:
+
+For now, you can't access a variable inside another scope.
