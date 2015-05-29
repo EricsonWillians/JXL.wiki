@@ -19,7 +19,7 @@ JXL is heavily under development and at it's current state it's impossible to be
 
 #### How?
 
-You need to download the [Standalone Jython 2.7.0](http://www.jython.org/downloads.html) jar file and have java installed in your computer. After you have it, and you've downloaded JXLInterpreter.py, you can execute the xml files with the following command:
+You need to download the [Standalone Jython 2.7.0](http://www.jython.org/downloads.html) jar file and have java installed on your computer. After you have it, and you've downloaded JXLInterpreter.py, you can execute the xml files with the following command:
 
 `java -jar jython.jar JXLInterpreter.py file.xml`
 
