@@ -44,10 +44,12 @@ JXL Hello World! example (I'll include the version and encoding only on this one
 </JXL>
 ```
 
+JXL Hello World example as a Python expression.
+
 ```
 <JXL>
 	<main>
-		<hello>Hello World as a Python Expression!</hello> <!-- hello stores string -->
+		<hello>Hello World as a Python expression!</hello> <!-- hello stores string -->
 		<var>sys.stdout.write(hello)</var> <!-- var stores None -->
 	</main>
 </JXL>
