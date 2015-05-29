@@ -26,6 +26,8 @@ Where the file.xml is the path to your file, of course. The path is passed as a 
 
 `java -jar jython-standalone-2.7.0.jar JXLInterpreter.py file.xml`
 
+(Considering that you ARE in the dir that jython-standalone-2.7.0.jar and JXLInterpreter.py are, of course)
+
 Soon I'll make it less painful to execute the xml files.
 
 #### Trivial Examples
