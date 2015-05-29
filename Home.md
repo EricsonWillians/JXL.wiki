@@ -39,7 +39,7 @@ Soon I'll make it less painful to execute the xml files.
 <!-- Example Program in the Java Extensible Language -->
 <JXL>
 	<main>
-                <hello>"Hello World!"</hello> <!-- String object gets stored in hello -->
+		<hello>"Hello World!"</hello> <!-- String object gets stored in hello -->
 		<print>hello</print>
 	</main>
 </JXL>
