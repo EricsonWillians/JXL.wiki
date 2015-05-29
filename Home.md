@@ -108,6 +108,17 @@ You can't split the code inside the python keyword tag in multiple lines because
 </JXL>
 ```
 
+**Native Unicode support in tags:**
+
+```
+<JXL>
+	<main>
+		<çáà>u"Exemplo de Caractéres na minha Língua Portuguesa: çáà."</çáà>
+		<print>çáà</print>
+	</main>
+</JXL>
+```
+
 **Multiple scopes:**
 
 ```
