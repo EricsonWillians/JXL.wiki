@@ -33,7 +33,7 @@ Soon I'll make it less painful to execute the xml files.
 
 #### Trivial Examples
 
-**JXL Hello World! example (I'll include the version and encoding only on this one):**
+**JXL Hello World! example:**
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -45,6 +45,10 @@ Soon I'll make it less painful to execute the xml files.
 	</main>
 </JXL>
 ```
+
+###### Observation:
+
+I'll include the version and encoding only on this one.
 
 **JXL Hello World example as an obvious Python expression:**
 
