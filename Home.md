@@ -77,3 +77,18 @@ Python statements from inside the XML file using the python keyword tag:
 	</main>
 </JXL>
 ```
+
+Multi-line python statements:
+
+```
+<JXL>
+	<main>
+		<python>x = 3;y = 5; print(x + y)</python>
+		<python>x = 7; print(x * y)</python>
+	</main>
+</JXL>
+```
+
+###### Observation:
+
+You can't split the code inside <python> in multiple lines because, if you want that, you should just close JXL and stick with pure Python.
