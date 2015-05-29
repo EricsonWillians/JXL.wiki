@@ -1,15 +1,9 @@
 # JXL Documentation
 
-* [Keyword XML Tags](https://github.com/EricsonWillians/JXL/wiki#keyword-xml-tags)
 * [What's expected from you](https://github.com/EricsonWillians/JXL/wiki#whats-expected-from-you)
 * [How?](https://github.com/EricsonWillians/JXL/wiki#how)
 * [JXL Examples](https://github.com/EricsonWillians/JXL/wiki#trivial-examples)
-
-#### Keyword XML Tags
-
-* JXL
-* print
-* python
+* [Keyword XML Tags](https://github.com/EricsonWillians/JXL/wiki#keyword-xml-tags)
 
 #### What's expected from you
 
@@ -125,3 +119,9 @@ You can't split the code inside <python> in multiple lines because, if you want 
 ###### Observation:
 
 For now, you can't access a variable inside another scope.
+
+#### Keyword XML Tags
+
+* JXL
+* print
+* python
