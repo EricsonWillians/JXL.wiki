@@ -4,6 +4,12 @@
 * JXL
 * python
 
+#### How?
+
+Terminal command to run the XML file:
+
+`java -jar jython.jar JXLInterpreter.py file.xml`
+
 #### Examples
 
 JXL Hello World example (I'll include the version and encoding only on this one):
@@ -18,10 +24,6 @@ JXL Hello World example (I'll include the version and encoding only on this one)
 	</main>
 </JXL>
 ```
-
-Terminal command to run the XML file:
-
-`java -jar jython.jar JXLInterpreter.py file.xml`
 
 Python statements from inside the XML file using the python keyword tag:
 
