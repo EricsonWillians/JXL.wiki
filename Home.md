@@ -95,7 +95,7 @@ I'll include the version and encoding only on this one.
 
 ###### Observation:
 
-You can't split the code inside <python> in multiple lines because, if you want that, you should just close JXL and stick with pure Python.
+You can't split the code inside the python keyword tag in multiple lines because, if you want that, you should just close JXL and stick with pure Python.
 
 **Multiple scopes:**
 
