@@ -32,11 +32,19 @@ Soon I'll make it less painful to execute the xml files.
 
 #### Trivial Examples
 
-JXL Hello World example (I'll include the version and encoding only on this one):
+JXL Hello World! example (I'll include the version and encoding only on this one):
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Example Program in the Java Extensible Language -->
+<JXL>
+	<main>
+		<print>Hello World!</print>
+	</main>
+</JXL>
+```
+
+```
 <JXL>
 	<main>
 		<hello>Hello World as a Python Expression!</hello> <!-- hello stores string -->
