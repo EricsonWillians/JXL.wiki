@@ -32,7 +32,7 @@ Soon I'll make it less painful to execute the xml files.
 
 #### Trivial Examples
 
-JXL Hello World! example (I'll include the version and encoding only on this one):
+* JXL Hello World! example (I'll include the version and encoding only on this one):
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -45,7 +45,7 @@ JXL Hello World! example (I'll include the version and encoding only on this one
 </JXL>
 ```
 
-JXL Hello World example as an obvious Python expression.
+* JXL Hello World example as an obvious Python expression.
 
 ```
 <JXL>
@@ -56,7 +56,7 @@ JXL Hello World example as an obvious Python expression.
 </JXL>
 ```
 
-Normal expression:
+* Normal expression:
 
 ```
 <JXL>
@@ -67,7 +67,7 @@ Normal expression:
 </JXL>
 ```
 
-Python statements from inside the XML file using the python keyword tag:
+* Python statements from inside the XML file using the python keyword tag:
 
 ```
 <JXL>
@@ -78,7 +78,7 @@ Python statements from inside the XML file using the python keyword tag:
 </JXL>
 ```
 
-Multi-line python statements:
+* Multi-line python statements:
 
 ```
 <JXL>
