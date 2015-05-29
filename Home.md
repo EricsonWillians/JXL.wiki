@@ -39,18 +39,30 @@ JXL Hello World! example (I'll include the version and encoding only on this one
 <!-- Example Program in the Java Extensible Language -->
 <JXL>
 	<main>
-		<print>Hello World!</print>
+                <hello>"Hello World!"</hello> <!-- String object gets stored in hello -->
+		<print>hello</print>
 	</main>
 </JXL>
 ```
 
-JXL Hello World example as a Python expression.
+JXL Hello World example as an obvious Python expression.
 
 ```
 <JXL>
 	<main>
-		<hello>Hello World as a Python expression!</hello> <!-- hello stores string -->
+		<hello>"Hello World as a Python expression!"</hello> <!-- hello stores string -->
 		<var>sys.stdout.write(hello)</var> <!-- var stores None -->
+	</main>
+</JXL>
+```
+
+Normal expression:
+
+```
+<JXL>
+	<main>
+		<example>(4 * 2) * 9</example>
+		<print>example</print>
 	</main>
 </JXL>
 ```
