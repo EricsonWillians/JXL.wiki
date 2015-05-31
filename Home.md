@@ -108,6 +108,25 @@ You can't split the code inside the python keyword tag in multiple lines because
 </JXL>
 ```
 
+**Bizarre Python List Comprehension example:**
+
+```
+<JXL>
+	<main>
+		<x>
+		[
+		x
+		for
+		x
+		in
+		range(10)
+		]
+		</x>
+		<print>x</print>
+	</main>
+</JXL>
+```
+
 **Native Unicode support in tags:**
 
 ```
